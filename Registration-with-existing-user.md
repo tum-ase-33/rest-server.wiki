@@ -1,1 +1,1 @@
-![](https://github.com/tum-ase-33/rest-server/blob/master/docs/www/use-cases-Dateien/png_1.png?raw=true)
+![](https://github.com/tum-ase-33/rest-server/blob/master/docs/www/use-cases-Dateien/png_2.png?raw=true)
